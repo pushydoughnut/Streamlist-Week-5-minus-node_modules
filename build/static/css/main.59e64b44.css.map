@@ -1,0 +1,1 @@
+{"version":3,"file":"static/css/main.59e64b44.css","mappings":"AAAA,KAEE,kBAAmB,CADnB,gCAAkC,CAElC,QAAS,CACT,SACF,CAEA,eACE,eACF","sources":["styles.css"],"sourcesContent":["body {\r\n  font-family: system-ui, sans-serif;\r\n  background: #f8fafc;\r\n  margin: 0;\r\n  padding: 0;\r\n}\r\n\r\n.movie-results {\r\n  margin-top: 1rem;\r\n}\r\n"],"names":[],"sourceRoot":""}
